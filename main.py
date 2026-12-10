@@ -1,4 +1,5 @@
 
+import utils.session
 customers = {}
 
 
